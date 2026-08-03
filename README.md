@@ -22,8 +22,7 @@ There's no design spec. Functional and readable is enough — this isn't being
 judged on visual polish.
 
 You're welcome to use AI tools while building this. If you do, include a
-short note on where you used it, and if you caught it getting something
-wrong.
+short note on where you used it, and if you caught it getting something wrong, You will also have to explain your strategy when prompting the AI.
 
 
 ## Submitting
