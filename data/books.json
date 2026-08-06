@@ -1,11 +1,56 @@
 [
-  { "name": "PLACEHOLDER", "category": "Sirah", "file": "PLACEHOLDER.pdf" },
-  { "name": "PLACEHOLDER", "category": "Sirah", "file": "PLACEHOLDER.pdf" },
-  { "name": "PLACEHOLDER", "category": "Sirah", "file": "PLACEHOLDER.pdf" },
-  { "name": "PLACEHOLDER", "category": "Fiction", "file": "PLACEHOLDER.pdf" },
-  { "name": "PLACEHOLDER", "category": "Fiction", "file": "PLACEHOLDER.pdf" },
-  { "name": "PLACEHOLDER", "category": "Fiction", "file": "PLACEHOLDER.pdf" },
-  { "name": "PLACEHOLDER", "category": "Non-Fiction", "file": "PLACEHOLDER.pdf" },
-  { "name": "PLACEHOLDER", "category": "Non-Fiction", "file": "PLACEHOLDER.pdf" },
-  { "name": "PLACEHOLDER", "category": "Non-Fiction", "file": "PLACEHOLDER.pdf" }
+  {
+    "name": "Anak yang Lupa Diri E-Book",
+    "author": "LC KLT Kg Pauh Panji, Kota Bharu",
+    "category": "Fiction",
+    "file": "fiction/Anak yang Lupa Diri E-Book.pdf"
+  },
+  {
+    "name": "Belajar dengan Hati Ikhlas E-Book",
+    "author": "LC KLT Kg Pauh Panji, Kota Bharu Tadika Kalaam Khalifah Al Fadhl",
+    "category": "Fiction",
+    "file": "fiction/Belajar dengan Hati Ikhlas E-Book.pdf"
+  },
+  {
+    "name": "Kebajikan yang tidak dicatat",
+    "author": "azrankhaireail",
+    "category": "Fiction",
+    "file": "fiction/Kebajikan yang tidak dicatat.pdf"
+  },
+  {
+    "name": "Kenali Gajah E-book",
+    "author": "LC KLT Kg Pauh Panji, Kota Bharu Tadika Kalaam Khalifah Al Fadhl",
+    "category": "Non-Fiction",
+    "file": "non-fiction/Kenali Gajah E-book.pdf"
+  },
+  {
+    "name": "Keunikan Gua di Malaysia E-Book",
+    "author": "LC KLT Kg Pauh Panji, Kota Bharu",
+    "category": "Non-Fiction",
+    "file": "non-fiction/Keunikan Gua di Malaysia E-Book.pdf"
+  },
+  {
+    "name": "Rahsia Matahari E-Book",
+    "author": "LC KLT Kg Pauh Panji, Kota Bharu",
+    "category": "Non-Fiction",
+    "file": "non-fiction/Rahsia Matahari E-Book.pdf"
+  },
+  {
+    "name": "Kesabaran Nabi Ayub a.s. e-book",
+    "author": "LC KLT Kg Pauh Panji, Kota Bharu Tadika Kalaam Khalifah Al Fadhl",
+    "category": "Sirah",
+    "file": "sirah/Kesabaran Nabi Ayub a.s. e-book.pdf"
+  },
+  {
+    "name": "Lembu Betina yang Istimewa ebook jawi",
+    "author": "LC KLT Kg Pauh Panji, Kota Bharu Tadika Kalaam Khalifah Al Fadhl",
+    "category": "Sirah",
+    "file": "sirah/Lembu Betina yang Istimewa ebook jawi.pdf"
+  },
+  {
+    "name": "Nabi Ibrahim a.s. dan Api yang Sejuk ebook",
+    "author": "LC KLT Kg Pauh Panji",
+    "category": "Sirah",
+    "file": "sirah/Nabi Ibrahim a.s. dan Api yang Sejuk ebook .pdf"
+  }
 ]
