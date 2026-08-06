@@ -1,5 +1,47 @@
-
-
 [
-    { "name": "PLACEHOLDER", "category": "Sirah" , "path": "ios/books/sirah/Kesabaran Nabi Ayub a.s. e-book.pdf"}
+  {
+    "name": "Anak yang Lupa Diri E-Book",
+    "category": "fiction",
+    "path": "books/fiction/Anak yang Lupa Diri E-Book.pdf"
+  },
+  {
+    "name": "Belajar dengan Hati Ikhlas E-Book",
+    "category": "fiction",
+    "path": "books/fiction/Belajar dengan Hati Ikhlas E-Book.pdf"
+  },
+  {
+    "name": "Kebajikan yang tidak dicatat",
+    "category": "fiction",
+    "path": "books/fiction/Kebajikan yang tidak dicatat.pdf"
+  },
+  {
+    "name": "Kenali Gajah E-book",
+    "category": "non-fiction",
+    "path": "books/non-fiction/Kenali Gajah E-book.pdf"
+  },
+  {
+    "name": "Keunikan Gua di Malaysia E-Book",
+    "category": "non-fiction",
+    "path": "books/non-fiction/Keunikan Gua di Malaysia E-Book.pdf"
+  },
+  {
+    "name": "Rahsia Matahari E-Book",
+    "category": "non-fiction",
+    "path": "books/non-fiction/Rahsia Matahari E-Book.pdf"
+  },
+  {
+    "name": "Kesabaran Nabi Ayub a.s. e-book",
+    "category": "sirah",
+    "path": "books/sirah/Kesabaran Nabi Ayub a.s. e-book.pdf"
+  },
+  {
+    "name": "Lembu Betina yang Istimewa ebook jawi",
+    "category": "sirah",
+    "path": "books/sirah/Lembu Betina yang Istimewa ebook jawi.pdf"
+  },
+  {
+    "name": "Nabi Ibrahim a.s. dan Api yang Sejuk ebook",
+    "category": "sirah",
+    "path": "books/sirah/Nabi Ibrahim a.s. dan Api yang Sejuk ebook .pdf"
+  }
 ]
