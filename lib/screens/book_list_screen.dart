@@ -2,22 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../models/book.dart';
 import '../services/book_repository.dart';
+import '../utils/book_query.dart';
 import 'pdf_viewer_screen.dart';
-
-enum BookSortOrder { titleAsc, titleDesc, category }
-
-extension on BookSortOrder {
-  String get label {
-    switch (this) {
-      case BookSortOrder.titleAsc:
-        return 'Title (A-Z)';
-      case BookSortOrder.titleDesc:
-        return 'Title (Z-A)';
-      case BookSortOrder.category:
-        return 'Category';
-    }
-  }
-}
 
 /// Main screen: lists the books from `data/books.json` with search + sort,
 /// and opens the matching PDF (if any) when a book is tapped.
@@ -48,37 +34,7 @@ class _BookListScreenState extends State<BookListScreen> {
   }
 
   List<Book> _visibleBooks(List<Book> allBooks) {
-    final query = _query.trim().toLowerCase();
-    final filtered = query.isEmpty
-        ? allBooks
-        : allBooks.where((book) {
-            return book.name.toLowerCase().contains(query) ||
-                book.category.toLowerCase().contains(query);
-          }).toList();
-
-    final sorted = [...filtered];
-    switch (_sortOrder) {
-      case BookSortOrder.titleAsc:
-        sorted.sort(
-          (a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()),
-        );
-        break;
-      case BookSortOrder.titleDesc:
-        sorted.sort(
-          (a, b) => b.name.toLowerCase().compareTo(a.name.toLowerCase()),
-        );
-        break;
-      case BookSortOrder.category:
-        sorted.sort((a, b) {
-          final byCategory = a.category.toLowerCase().compareTo(
-            b.category.toLowerCase(),
-          );
-          if (byCategory != 0) return byCategory;
-          return a.name.toLowerCase().compareTo(b.name.toLowerCase());
-        });
-        break;
-    }
-    return sorted;
+    return filterAndSortBooks(allBooks, query: _query, sortOrder: _sortOrder);
   }
 
   @override
