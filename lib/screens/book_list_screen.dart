@@ -62,10 +62,12 @@ class _BookListScreenState extends State<BookListScreen> {
         sorted.sort(
           (a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()),
         );
+        break;
       case BookSortOrder.titleDesc:
         sorted.sort(
           (a, b) => b.name.toLowerCase().compareTo(a.name.toLowerCase()),
         );
+        break;
       case BookSortOrder.category:
         sorted.sort((a, b) {
           final byCategory = a.category.toLowerCase().compareTo(
@@ -74,6 +76,7 @@ class _BookListScreenState extends State<BookListScreen> {
           if (byCategory != 0) return byCategory;
           return a.name.toLowerCase().compareTo(b.name.toLowerCase());
         });
+        break;
     }
     return sorted;
   }
@@ -158,7 +161,7 @@ class _BookListScreenState extends State<BookListScreen> {
                       )
                     : ListView.separated(
                         itemCount: visibleBooks.length,
-                        separatorBuilder: (_, __) => const Divider(height: 1),
+                        separatorBuilder: (_, _) => const Divider(height: 1),
                         itemBuilder: (context, index) {
                           final book = visibleBooks[index];
                           return _BookListTile(book: book);
